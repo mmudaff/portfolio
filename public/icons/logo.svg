@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7.5" fill="#18181B" stroke="#27272A" stroke-width="1.5"/>
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M6.5 10.5H10.7C13.3 10.5 15 12.2 15 16C15 19.8 13.3 21.5 10.7 21.5H6.5V10.5ZM8.7 12.5V19.5H10.6C12 19.5 12.8 18.4 12.8 16C12.8 13.6 12 12.5 10.6 12.5H8.7Z"
+    fill="#FAFAFA"
+  />
+  <path
+    d="M16.8 10.5H25.2V12.5L19.6 19.5H25.2V21.5H16.8V19.5L22.4 12.5H16.8V10.5Z"
+    fill="#818CF8"
+  />
+</svg>
