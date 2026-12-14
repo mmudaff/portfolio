@@ -32,7 +32,7 @@ export interface SkillCategory {
   id: string;
   title: string;
   subtitle: string;
-  accent: "indigo" | "sky" | "emerald" | "zinc";
+  accent: "blue" | "sky" | "emerald" | "zinc";
   items: SkillItem[];
 }
 
@@ -84,7 +84,7 @@ export const skillsData: SkillCategory[] = [
     id: "architecture",
     title: "Architecture & Concepts",
     subtitle: "System design, security & reliability",
-    accent: "indigo",
+    accent: "blue",
     items: [
       { name: "MVVM", iconKey: "mvvm" },
       { name: "Clean Architecture", iconKey: "clean" },

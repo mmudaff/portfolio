@@ -66,15 +66,15 @@ export function ContactSection() {
             {/* Subtle top ambient radial glow */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute left-1/2 top-0 h-56 w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-500/15 blur-[90px] dark:bg-indigo-500/20"
+              className="pointer-events-none absolute left-1/2 top-0 h-56 w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-500/15 blur-[90px] dark:bg-blue-500/20"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-400/50 to-transparent"
+              className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-blue-400/50 to-transparent"
             />
 
             <div className="relative mx-auto max-w-2xl">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-blue-600 dark:text-blue-400">
                 05 / Contact
               </p>
               <h2 className="mt-4 text-3xl font-semibold tracking-tight text-zinc-950 dark:text-zinc-50 sm:text-4xl">
@@ -88,7 +88,7 @@ export function ContactSection() {
               <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
                 <a
                   href={`mailto:${profileData.email}`}
-                  className="inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-5 py-3 text-sm font-medium text-zinc-50 transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200"
+                  className="inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-5 py-3 text-sm font-medium text-zinc-50 transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />
                   <span>Send an Email</span>
@@ -98,7 +98,7 @@ export function ContactSection() {
                   type="button"
                   onClick={handleCopyEmail}
                   aria-label="Copy email address"
-                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-300/90 bg-white px-4 py-3 font-mono text-xs font-medium text-zinc-700 transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-400 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.12] dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-white/25 dark:hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-300/90 bg-white px-4 py-3 font-mono text-xs font-medium text-zinc-700 transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-400 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.12] dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-white/25 dark:hover:text-white"
                 >
                   {copied ? (
                     <>
@@ -120,7 +120,7 @@ export function ContactSection() {
                   href={profileData.linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-200/90 bg-zinc-50/90 px-4 py-2.5 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-white hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:border-white/[0.18] dark:hover:bg-white/[0.07] dark:hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-200/90 bg-zinc-50/90 px-4 py-2.5 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-white hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:border-white/[0.18] dark:hover:bg-white/[0.07] dark:hover:text-white"
                 >
                   <LinkedInIcon className="h-4 w-4" />
                   <span>LinkedIn</span>
@@ -131,7 +131,7 @@ export function ContactSection() {
                   href={profileData.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-200/90 bg-zinc-50/90 px-4 py-2.5 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-white hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:border-white/[0.18] dark:hover:bg-white/[0.07] dark:hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-200/90 bg-zinc-50/90 px-4 py-2.5 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-white hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:border-white/[0.18] dark:hover:bg-white/[0.07] dark:hover:text-white"
                 >
                   <GitHubIcon className="h-4 w-4" />
                   <span>GitHub</span>
@@ -141,7 +141,7 @@ export function ContactSection() {
                 <a
                   href={withBasePath(profileData.resumePath)}
                   download
-                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-200/90 bg-zinc-50/90 px-4 py-2.5 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-white hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:border-white/[0.18] dark:hover:bg-white/[0.07] dark:hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-xl border border-zinc-200/90 bg-zinc-50/90 px-4 py-2.5 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-white hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:border-white/[0.18] dark:hover:bg-white/[0.07] dark:hover:text-white"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
                   <span>Download Resume</span>

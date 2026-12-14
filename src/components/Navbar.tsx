@@ -56,7 +56,7 @@ export function Navbar() {
         <a
           href="#hero"
           onClick={handleNavClick}
-          className="group inline-flex items-center gap-2.5 rounded-lg py-1 pr-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+          className="group inline-flex items-center gap-2.5 rounded-lg py-1 pr-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
         >
           {/* Standard img used intentionally for static export basePath compatibility */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -86,7 +86,7 @@ export function Navbar() {
                 <a
                   href={item.href}
                   className={cn(
-                    "relative inline-flex items-center rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500",
+                    "relative inline-flex items-center rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500",
                     isActive
                       ? "text-zinc-950 dark:text-zinc-50"
                       : "text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100"
@@ -116,7 +116,7 @@ export function Navbar() {
                 ? `Switch to ${theme === "dark" ? "light" : "dark"} mode`
                 : "Toggle color theme"
             }
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200/80 bg-white/70 text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.08] dark:bg-zinc-900/70 dark:text-zinc-300 dark:hover:border-white/20 dark:hover:bg-zinc-800 dark:hover:text-white"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200/80 bg-white/70 text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.08] dark:bg-zinc-900/70 dark:text-zinc-300 dark:hover:border-white/20 dark:hover:bg-zinc-800 dark:hover:text-white"
           >
             {mounted && theme === "light" ? (
               <Moon className="h-4 w-4" aria-hidden="true" />
@@ -131,7 +131,7 @@ export function Navbar() {
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation"
             aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200/80 bg-white/70 text-zinc-700 transition-colors hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.08] dark:bg-zinc-900/70 dark:text-zinc-300 dark:hover:bg-zinc-800 md:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200/80 bg-white/70 text-zinc-700 transition-colors hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.08] dark:bg-zinc-900/70 dark:text-zinc-300 dark:hover:bg-zinc-800 md:hidden"
           >
             {mobileMenuOpen ? (
               <X className="h-4 w-4" aria-hidden="true" />
@@ -170,7 +170,7 @@ export function Navbar() {
                     >
                       <span>{item.label}</span>
                       {isActive ? (
-                        <span className="h-1.5 w-1.5 rounded-full bg-indigo-500" />
+                        <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
                       ) : null}
                     </a>
                   </li>

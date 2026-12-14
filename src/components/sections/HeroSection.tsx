@@ -230,7 +230,7 @@ const CODE_TABS: CodeTab[] = [
 ];
 
 const TONE_CLASS: Record<string, string> = {
-  keyword: "text-indigo-600 dark:text-indigo-400",
+  keyword: "text-blue-600 dark:text-blue-400",
   type: "text-sky-700 dark:text-sky-300",
   string: "text-emerald-700 dark:text-emerald-400",
   comment: "text-zinc-500 dark:text-zinc-500",
@@ -270,7 +270,7 @@ export function HeroSection() {
                 }
           }
           transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute left-1/2 top-[-140px] h-[440px] w-[760px] -translate-x-1/2 rounded-full bg-indigo-500/15 blur-[120px] dark:bg-indigo-500/20"
+          className="absolute left-1/2 top-[-140px] h-[440px] w-[760px] -translate-x-1/2 rounded-full bg-blue-500/15 blur-[120px] dark:bg-blue-500/20"
         />
         {/* Subtle technical corner coordinate lines */}
         <svg
@@ -334,15 +334,15 @@ export function HeroSection() {
               className="mt-7 flex flex-wrap items-center gap-2.5"
             >
               <span className="inline-flex items-center gap-2 rounded-lg border border-zinc-200/80 bg-white/75 px-3 py-1.5 text-xs font-medium text-zinc-700 dark:border-white/[0.08] dark:bg-zinc-900/60 dark:text-zinc-300">
-                <Sparkles className="h-3.5 w-3.5 text-indigo-500" aria-hidden="true" />
+                <Sparkles className="h-3.5 w-3.5 text-blue-500" aria-hidden="true" />
                 {profileData.experienceYears}
               </span>
               <span className="inline-flex items-center gap-2 rounded-lg border border-zinc-200/80 bg-white/75 px-3 py-1.5 text-xs font-medium text-zinc-700 dark:border-white/[0.08] dark:bg-zinc-900/60 dark:text-zinc-300">
-                <Smartphone className="h-3.5 w-3.5 text-indigo-500" aria-hidden="true" />
+                <Smartphone className="h-3.5 w-3.5 text-blue-500" aria-hidden="true" />
                 {profileData.specialization}
               </span>
               <span className="inline-flex items-center gap-2 rounded-lg border border-zinc-200/80 bg-white/75 px-3 py-1.5 text-xs font-medium text-zinc-700 dark:border-white/[0.08] dark:bg-zinc-900/60 dark:text-zinc-300">
-                <MapPin className="h-3.5 w-3.5 text-indigo-500" aria-hidden="true" />
+                <MapPin className="h-3.5 w-3.5 text-blue-500" aria-hidden="true" />
                 Location: {profileData.location}
               </span>
             </motion.div>
@@ -356,7 +356,7 @@ export function HeroSection() {
             >
               <a
                 href="#projects"
-                className="group inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-5 py-3 text-sm font-medium text-zinc-50 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200"
+                className="group inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-5 py-3 text-sm font-medium text-zinc-50 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200"
               >
                 <span>Explore My Work</span>
                 <ArrowDownRight
@@ -368,7 +368,7 @@ export function HeroSection() {
               <a
                 href={withBasePath(profileData.resumePath)}
                 download
-                className="inline-flex items-center gap-2 rounded-xl border border-zinc-300/90 bg-white/80 px-5 py-3 text-sm font-medium text-zinc-800 backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-400 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.12] dark:bg-zinc-900/70 dark:text-zinc-200 dark:hover:border-white/25 dark:hover:bg-zinc-900"
+                className="inline-flex items-center gap-2 rounded-xl border border-zinc-300/90 bg-white/80 px-5 py-3 text-sm font-medium text-zinc-800 backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-400 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.12] dark:bg-zinc-900/70 dark:text-zinc-200 dark:hover:border-white/25 dark:hover:bg-zinc-900"
               >
                 <Download className="h-4 w-4 text-zinc-500 dark:text-zinc-400" aria-hidden="true" />
                 <span>Download Resume</span>
@@ -387,7 +387,7 @@ export function HeroSection() {
               {/* Top subtle specular highlight */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-400/50 to-transparent"
+                className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-blue-400/50 to-transparent"
               />
 
               {/* Window Chrome & File Tabs */}
@@ -409,7 +409,7 @@ export function HeroSection() {
                         type="button"
                         onClick={() => setActiveTab(tab.id)}
                         className={cn(
-                          "rounded-md px-2.5 py-1 font-mono text-[11px] transition-colors focus-visible:outline-2 focus-visible:outline-indigo-500",
+                          "rounded-md px-2.5 py-1 font-mono text-[11px] transition-colors focus-visible:outline-2 focus-visible:outline-blue-500",
                           selected
                             ? "bg-zinc-200/80 font-medium text-zinc-950 dark:bg-white/[0.1] dark:text-zinc-100"
                             : "text-zinc-500 hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-200"
@@ -425,7 +425,7 @@ export function HeroSection() {
               {/* Sub-header */}
               <div className="flex items-center justify-between border-b border-zinc-200/60 bg-zinc-50/70 px-4 py-2 dark:border-white/[0.05] dark:bg-white/[0.02]">
                 <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-zinc-500 dark:text-zinc-400">
-                  <Terminal className="h-3 w-3 text-indigo-500" aria-hidden="true" />
+                  <Terminal className="h-3 w-3 text-blue-500" aria-hidden="true" />
                   {currentTab.title}
                 </span>
                 <span className="rounded-md border border-zinc-200/80 bg-white px-2 py-0.5 font-mono text-[10px] text-zinc-600 dark:border-white/[0.08] dark:bg-zinc-900 dark:text-zinc-400">
@@ -458,7 +458,7 @@ export function HeroSection() {
                   </span>
                   <span
                     aria-hidden="true"
-                    className="inline-block h-4 w-2 animate-pulse rounded-[1px] bg-indigo-500/80"
+                    className="inline-block h-4 w-2 animate-pulse rounded-[1px] bg-blue-500/80"
                   />
                 </div>
               </div>

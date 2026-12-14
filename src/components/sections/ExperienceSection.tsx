@@ -20,7 +20,7 @@ export function ExperienceSection() {
           {/* Vertical Timeline Rail */}
           <div
             aria-hidden="true"
-            className="absolute bottom-2 left-3 top-2 w-px bg-gradient-to-b from-indigo-500/60 via-zinc-300 to-transparent dark:via-zinc-800 sm:left-4"
+            className="absolute bottom-2 left-3 top-2 w-px bg-gradient-to-b from-blue-500/60 via-zinc-300 to-transparent dark:via-zinc-800 sm:left-4"
           />
 
           <div className="space-y-10">
@@ -30,15 +30,15 @@ export function ExperienceSection() {
                   {/* Timeline Node */}
                   <span
                     aria-hidden="true"
-                    className="absolute left-[7px] top-6 flex h-3 w-3 items-center justify-center rounded-full border-2 border-indigo-500 bg-zinc-50 dark:bg-[#09090B] sm:left-[11px]"
+                    className="absolute left-[7px] top-6 flex h-3 w-3 items-center justify-center rounded-full border-2 border-blue-500 bg-zinc-50 dark:bg-[#09090B] sm:left-[11px]"
                   >
-                    <span className="h-1 w-1 rounded-full bg-indigo-500" />
+                    <span className="h-1 w-1 rounded-full bg-blue-500" />
                   </span>
 
                   <div className="group rounded-2xl border border-zinc-200/80 bg-white/75 p-6 shadow-xs transition-all duration-200 hover:border-zinc-300 hover:bg-white dark:border-white/[0.08] dark:bg-zinc-900/45 dark:hover:border-white/[0.16] dark:hover:bg-zinc-900/75 sm:p-8">
                     <div className="flex flex-col justify-between gap-3 border-b border-zinc-200/70 pb-5 dark:border-white/[0.07] sm:flex-row sm:items-start">
                       <div>
-                        <p className="font-mono text-xs font-medium uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                        <p className="font-mono text-xs font-medium uppercase tracking-wider text-blue-600 dark:text-blue-400">
                           {item.company}
                         </p>
                         <h3 className="mt-1.5 text-xl font-semibold tracking-tight text-zinc-950 dark:text-zinc-50">
@@ -67,7 +67,7 @@ export function ExperienceSection() {
                         <li key={rIdx} className="flex items-start gap-3">
                           <span
                             aria-hidden="true"
-                            className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-500/80"
+                            className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500/80"
                           />
                           <span>{resp}</span>
                         </li>

@@ -32,7 +32,7 @@ export function ProjectsSection() {
                   {/* Subtle specular top line */}
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-400/40 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                    className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-blue-400/40 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                   />
 
                   <div className="grid items-center gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:gap-10">
@@ -48,12 +48,12 @@ export function ProjectsSection() {
                         type="button"
                         onClick={() => setSelectedProject(project)}
                         aria-label={`Inspect ${project.title} screenshots and architecture`}
-                        className="relative flex w-full items-center justify-center overflow-hidden rounded-2xl border border-zinc-200/80 bg-zinc-100/60 px-6 py-8 text-left transition-colors hover:border-zinc-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.08] dark:bg-white/[0.02] dark:hover:border-white/[0.16] sm:py-10"
+                        className="relative flex w-full items-center justify-center overflow-hidden rounded-2xl border border-zinc-200/80 bg-zinc-100/60 px-6 py-8 text-left transition-colors hover:border-zinc-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.08] dark:bg-white/[0.02] dark:hover:border-white/[0.16] sm:py-10"
                       >
                         {/* Subtle radial backdrop glow */}
                         <div
                           aria-hidden="true"
-                          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(99,102,241,0.12),transparent_65%)]"
+                          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(59,130,246,0.14),transparent_65%)]"
                         />
 
                         {/* Portrait Phone Frame (hugs exact image aspect ratio) */}
@@ -82,7 +82,7 @@ export function ProjectsSection() {
                       }
                     >
                       <div className="flex flex-wrap items-center gap-2.5">
-                        <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/25 bg-indigo-500/10 px-3 py-1 font-mono text-[11px] font-medium text-indigo-700 dark:text-indigo-300">
+                        <span className="inline-flex items-center gap-1.5 rounded-full border border-blue-500/25 bg-blue-500/10 px-3 py-1 font-mono text-[11px] font-medium text-blue-700 dark:text-blue-300">
                           <Smartphone className="h-3 w-3" aria-hidden="true" />
                           {project.platforms}
                         </span>
@@ -109,7 +109,7 @@ export function ProjectsSection() {
                             <li key={cIdx} className="flex items-start gap-2.5">
                               <span
                                 aria-hidden="true"
-                                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-500/80"
+                                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500/80"
                               />
                               <span>{item}</span>
                             </li>
@@ -134,7 +134,7 @@ export function ProjectsSection() {
                         <button
                           type="button"
                           onClick={() => setSelectedProject(project)}
-                          className="inline-flex items-center gap-2 rounded-xl border border-zinc-300/90 bg-zinc-950 px-4 py-2.5 text-sm font-medium text-zinc-50 transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-white/[0.12] dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-white"
+                          className="inline-flex items-center gap-2 rounded-xl border border-zinc-300/90 bg-zinc-950 px-4 py-2.5 text-sm font-medium text-zinc-50 transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:border-white/[0.12] dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-white"
                         >
                           <span>View Details</span>
                           <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

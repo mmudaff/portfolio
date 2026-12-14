@@ -74,7 +74,7 @@ function ProjectModalContent({
         {/* Header */}
         <div className="sticky top-0 z-20 flex items-center justify-between border-b border-zinc-200/80 bg-white/90 px-6 py-4 backdrop-blur-md dark:border-white/[0.08] dark:bg-[#111114]/90">
           <div>
-            <p className="font-mono text-xs uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+            <p className="font-mono text-xs uppercase tracking-wider text-blue-600 dark:text-blue-400">
               {project.category} · {project.platforms}
             </p>
             <h3
@@ -89,7 +89,7 @@ function ProjectModalContent({
             type="button"
             onClick={onClose}
             aria-label="Close project details"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200/80 bg-zinc-50 text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:border-white/[0.1] dark:bg-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-white"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200/80 bg-zinc-50 text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-blue-500 dark:border-white/[0.1] dark:bg-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-white"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -102,7 +102,7 @@ function ProjectModalContent({
               <div className="relative flex items-center justify-center overflow-hidden rounded-xl border border-zinc-200/80 bg-zinc-100/60 px-12 py-6 dark:border-white/[0.08] dark:bg-white/[0.02] sm:px-16 sm:py-8">
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(99,102,241,0.12),transparent_65%)]"
+                  className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(59,130,246,0.14),transparent_65%)]"
                 />
 
                 <div className="relative overflow-hidden rounded-[26px] border border-zinc-300/90 shadow-2xl shadow-zinc-950/15 dark:border-white/[0.14] dark:shadow-black/60">
@@ -126,7 +126,7 @@ function ProjectModalContent({
                         )
                       }
                       aria-label="Previous screenshot"
-                      className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-zinc-300/80 bg-white/90 text-zinc-800 backdrop-blur-md transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-indigo-500 dark:border-white/15 dark:bg-zinc-900/85 dark:text-zinc-100 dark:hover:bg-zinc-800 sm:left-5"
+                      className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-zinc-300/80 bg-white/90 text-zinc-800 backdrop-blur-md transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-blue-500 dark:border-white/15 dark:bg-zinc-900/85 dark:text-zinc-100 dark:hover:bg-zinc-800 sm:left-5"
                     >
                       <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -138,7 +138,7 @@ function ProjectModalContent({
                         )
                       }
                       aria-label="Next screenshot"
-                      className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-zinc-300/80 bg-white/90 text-zinc-800 backdrop-blur-md transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-indigo-500 dark:border-white/15 dark:bg-zinc-900/85 dark:text-zinc-100 dark:hover:bg-zinc-800 sm:right-5"
+                      className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-zinc-300/80 bg-white/90 text-zinc-800 backdrop-blur-md transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-blue-500 dark:border-white/15 dark:bg-zinc-900/85 dark:text-zinc-100 dark:hover:bg-zinc-800 sm:right-5"
                     >
                       <ChevronRight className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -160,7 +160,7 @@ function ProjectModalContent({
                       className={cn(
                         "h-2 rounded-full transition-all",
                         idx === activeIndex
-                          ? "w-6 bg-indigo-500"
+                          ? "w-6 bg-blue-500"
                           : "w-2 bg-zinc-300 hover:bg-zinc-400 dark:bg-zinc-700 dark:hover:bg-zinc-600"
                       )}
                     />
@@ -187,7 +187,7 @@ function ProjectModalContent({
                 {project.keyContributions.map((contribution, idx) => (
                   <li key={idx} className="flex items-start gap-2.5">
                     <CheckCircle2
-                      className="mt-0.5 h-4 w-4 shrink-0 text-indigo-500"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-blue-500"
                       aria-hidden="true"
                     />
                     <span>{contribution}</span>
@@ -199,7 +199,7 @@ function ProjectModalContent({
             <div className="space-y-6 md:col-span-5">
               <div className="rounded-xl border border-zinc-200/80 bg-zinc-50/80 p-5 dark:border-white/[0.08] dark:bg-zinc-900/60">
                 <h4 className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
-                  <Layers className="h-3.5 w-3.5 text-indigo-500" aria-hidden="true" />
+                  <Layers className="h-3.5 w-3.5 text-blue-500" aria-hidden="true" />
                   Architecture Highlights
                 </h4>
                 <ul className="mt-3 space-y-2 text-sm text-zinc-700 dark:text-zinc-300">
@@ -207,7 +207,7 @@ function ProjectModalContent({
                     <li key={item} className="flex items-start gap-2">
                       <span
                         aria-hidden="true"
-                        className="mt-2 h-1 w-1 shrink-0 rounded-full bg-indigo-500"
+                        className="mt-2 h-1 w-1 shrink-0 rounded-full bg-blue-500"
                       />
                       <span>{item}</span>
                     </li>
