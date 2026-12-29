@@ -284,7 +284,7 @@ export function HeroSection() {
       </div>
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Editorial Content */}
           <div className="lg:col-span-7">
             {/* Status Pill */}
@@ -392,13 +392,13 @@ export function HeroSection() {
 
               {/* Window Chrome & File Tabs */}
               <div className="flex items-center justify-between border-b border-zinc-200/80 px-4 py-3 dark:border-white/[0.07]">
-                <div className="flex items-center gap-1.5" aria-hidden="true">
+                <div className="hidden sm:flex items-center gap-1.5" aria-hidden="true">
                   <span className="h-2.5 w-2.5 rounded-full bg-zinc-300 dark:bg-zinc-700" />
                   <span className="h-2.5 w-2.5 rounded-full bg-zinc-300 dark:bg-zinc-700" />
                   <span className="h-2.5 w-2.5 rounded-full bg-zinc-300 dark:bg-zinc-700" />
                 </div>
 
-                <div role="tablist" aria-label="Code preview tabs" className="flex items-center gap-1">
+                <div role="tablist" aria-label="Code preview tabs" className="flex w-full items-center justify-between gap-1 sm:w-auto">
                   {CODE_TABS.map((tab) => {
                     const selected = tab.id === activeTab;
                     return (
@@ -409,7 +409,7 @@ export function HeroSection() {
                         type="button"
                         onClick={() => setActiveTab(tab.id)}
                         className={cn(
-                          "rounded-md px-2.5 py-1 font-mono text-[11px] transition-colors focus-visible:outline-2 focus-visible:outline-blue-500",
+                          "rounded-md px-1.5 sm:px-2.5 py-1 font-mono text-[11px] transition-colors focus-visible:outline-2 focus-visible:outline-blue-500",
                           selected
                             ? "bg-zinc-200/80 font-medium text-zinc-950 dark:bg-white/[0.1] dark:text-zinc-100"
                             : "text-zinc-500 hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-200"
@@ -423,7 +423,7 @@ export function HeroSection() {
               </div>
 
               {/* Sub-header */}
-              <div className="flex items-center justify-between border-b border-zinc-200/60 bg-zinc-50/70 px-4 py-2 dark:border-white/[0.05] dark:bg-white/[0.02]">
+              <div className="flex flex-wrap items-center gap-2 justify-between border-b border-zinc-200/60 bg-zinc-50/70 px-4 py-2 dark:border-white/[0.05] dark:bg-white/[0.02]">
                 <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-zinc-500 dark:text-zinc-400">
                   <Terminal className="h-3 w-3 text-blue-500" aria-hidden="true" />
                   {currentTab.title}
@@ -436,8 +436,8 @@ export function HeroSection() {
               {/* Code Lines */}
               <div className="overflow-x-auto px-4 py-4 font-mono text-xs leading-6 sm:text-[12.5px]">
                 {currentTab.lines.map((line, index) => (
-                  <div key={`${currentTab.id}-${index}`} className="flex gap-4 whitespace-pre">
-                    <span className="w-5 select-none text-right text-zinc-400 dark:text-zinc-600">
+                  <div key={`${currentTab.id}-${index}`} className="flex gap-2 whitespace-pre-wrap [overflow-wrap:anywhere] sm:gap-4 sm:whitespace-pre">
+                    <span className="w-5 shrink-0 select-none text-right text-zinc-400 dark:text-zinc-600">
                       {line.num}
                     </span>
                     <code>
