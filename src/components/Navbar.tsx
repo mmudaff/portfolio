@@ -52,28 +52,24 @@ export function Navbar() {
         aria-label="Primary Navigation"
         className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8"
       >
-        {/* Personal Monogram / Logo */}
+        {/* Profile link */}
         <a
           href="#hero"
+          aria-label={`${profileData.name} — Home`}
           onClick={handleNavClick}
           className="group inline-flex items-center gap-2.5 rounded-lg py-1 pr-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
         >
           {/* Standard img used intentionally for static export basePath compatibility */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={withBasePath("/icons/logo.svg")}
-            alt={`${profileData.name} logo`}
-            width={30}
-            height={30}
-            className="h-7 w-7 rounded-md transition-transform duration-200 group-hover:scale-105"
+            src={withBasePath(profileData.profileImage)}
+            alt=""
+            width={36}
+            height={36}
+            className="h-9 w-9 shrink-0 rounded-full object-cover transition-transform duration-200 group-hover:scale-105"
           />
-          <span className="flex items-baseline gap-1.5">
-            <span className="text-sm font-semibold tracking-tight text-zinc-950 dark:text-zinc-50">
-              {profileData.initials}
-            </span>
-            <span className="hidden font-mono text-xs text-zinc-500 dark:text-zinc-400 sm:inline">
-              / {profileData.name}
-            </span>
+          <span className="hidden text-sm font-semibold tracking-tight text-zinc-950 dark:text-zinc-50 sm:inline">
+            {profileData.name}
           </span>
         </a>
 

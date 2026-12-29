@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import type { ReactNode } from "react";
 
 interface RevealProps {
@@ -11,12 +11,6 @@ interface RevealProps {
 }
 
 export function Reveal({ children, className, delay = 0, y = 16 }: RevealProps) {
-  const prefersReducedMotion = useReducedMotion();
-
-  if (prefersReducedMotion) {
-    return <div className={className}>{children}</div>;
-  }
-
   return (
     <motion.div
       initial={{ opacity: 0, y }}
@@ -27,7 +21,7 @@ export function Reveal({ children, className, delay = 0, y = 16 }: RevealProps) 
         delay,
         ease: [0.22, 1, 0.36, 1],
       }}
-      className={className}
+      className={`motion-reduce:opacity-100! motion-reduce:transform-none! ${className ?? ""}`}
     >
       {children}
     </motion.div>

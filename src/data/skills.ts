@@ -25,7 +25,6 @@ export interface SkillItem {
     | "di"
     | "security"
     | "performance";
-  svgPath?: string;
 }
 
 export interface SkillCategory {
@@ -43,14 +42,14 @@ export const skillsData: SkillCategory[] = [
     subtitle: "Native platform & modern UI toolkit",
     accent: "emerald",
     items: [
-      { name: "Kotlin", iconKey: "kotlin", svgPath: "/images/technologies/kotlin.svg" },
+      { name: "Kotlin", iconKey: "kotlin" },
       { name: "Java", iconKey: "java" },
-      { name: "Jetpack Compose", iconKey: "compose", svgPath: "/images/technologies/android.svg" },
+      { name: "Jetpack Compose", iconKey: "compose" },
       { name: "Android XML", iconKey: "xml" },
       { name: "Hilt", iconKey: "hilt" },
-      { name: "Firebase", iconKey: "firebase", svgPath: "/images/technologies/firebase.svg" },
+      { name: "Firebase", iconKey: "firebase" },
       { name: "REST API", iconKey: "api" },
-      { name: "Gradle", iconKey: "gradle", svgPath: "/images/technologies/gradle.svg" },
+      { name: "Gradle", iconKey: "gradle" },
     ],
   },
   {
@@ -59,8 +58,8 @@ export const skillsData: SkillCategory[] = [
     subtitle: "Apple ecosystem & declarative UI",
     accent: "sky",
     items: [
-      { name: "Swift", iconKey: "swift", svgPath: "/images/technologies/swift.svg" },
-      { name: "SwiftUI", iconKey: "swiftui", svgPath: "/images/technologies/apple.svg" },
+      { name: "Swift", iconKey: "swift" },
+      { name: "SwiftUI", iconKey: "swiftui" },
       { name: "UIKit", iconKey: "uikit" },
       { name: "URLSession", iconKey: "urlsession" },
       { name: "CocoaPods", iconKey: "cocoapods" },
@@ -72,12 +71,12 @@ export const skillsData: SkillCategory[] = [
     subtitle: "Daily workflow, debugging & design handoff",
     accent: "zinc",
     items: [
-      { name: "Git", iconKey: "git", svgPath: "/images/technologies/git.svg" },
+      { name: "Git", iconKey: "git" },
       { name: "GitHub", iconKey: "github" },
-      { name: "Android Studio", iconKey: "androidstudio", svgPath: "/images/technologies/android.svg" },
-      { name: "Xcode", iconKey: "xcode", svgPath: "/images/technologies/apple.svg" },
+      { name: "Android Studio", iconKey: "androidstudio" },
+      { name: "Xcode", iconKey: "xcode" },
       { name: "Postman", iconKey: "postman" },
-      { name: "Figma", iconKey: "figma", svgPath: "/images/technologies/figma.svg" },
+      { name: "Figma", iconKey: "figma" },
     ],
   },
   {

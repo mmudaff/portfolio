@@ -55,10 +55,7 @@ export function SkillsSection() {
                       key={item.name}
                       className="group inline-flex items-center gap-2 rounded-xl border border-zinc-200/80 bg-zinc-50/80 px-3.5 py-2 text-sm font-medium text-zinc-800 transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-500/35 hover:bg-white hover:text-zinc-950 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-zinc-200 dark:hover:border-blue-400/35 dark:hover:bg-white/[0.06] dark:hover:text-white"
                     >
-                      <SkillIcon
-                        item={item}
-                        className="h-4 w-4 text-zinc-500 transition-colors group-hover:text-blue-500 dark:text-zinc-400 dark:group-hover:text-blue-400"
-                      />
+                      <SkillIcon item={item} />
                       <span>{item.name}</span>
                     </li>
                   ))}
